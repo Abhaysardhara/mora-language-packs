@@ -2,148 +2,148 @@
   "updated": "2026-12-20",
   "packs": {
     "ar": {
-      "texts": 3245,
-      "bytes": 192586
+      "texts": 3247,
+      "bytes": 193072
     },
     "bn": {
-      "texts": 3245,
-      "bytes": 256574
+      "texts": 3247,
+      "bytes": 257161
     },
     "cs": {
-      "texts": 3245,
-      "bytes": 161424
+      "texts": 3247,
+      "bytes": 161809
     },
     "de": {
-      "texts": 3245,
-      "bytes": 169188
+      "texts": 3247,
+      "bytes": 169617
     },
     "el": {
-      "texts": 3245,
-      "bytes": 232803
+      "texts": 3247,
+      "bytes": 233341
     },
     "es": {
-      "texts": 3245,
-      "bytes": 169068
+      "texts": 3247,
+      "bytes": 169478
     },
     "fa": {
-      "texts": 3245,
-      "bytes": 201419
+      "texts": 3247,
+      "bytes": 201965
     },
     "fil": {
-      "texts": 3245,
-      "bytes": 172605
+      "texts": 3247,
+      "bytes": 173002
     },
     "fr": {
-      "texts": 3245,
-      "bytes": 174272
+      "texts": 3247,
+      "bytes": 174703
     },
     "gu": {
-      "texts": 3245,
-      "bytes": 251074
+      "texts": 3247,
+      "bytes": 251694
     },
     "he": {
-      "texts": 3245,
-      "bytes": 184612
+      "texts": 3247,
+      "bytes": 185066
     },
     "hi": {
-      "texts": 3245,
-      "bytes": 251941
+      "texts": 3247,
+      "bytes": 252539
     },
     "hu": {
-      "texts": 3245,
-      "bytes": 167429
+      "texts": 3247,
+      "bytes": 167831
     },
     "id": {
-      "texts": 3245,
-      "bytes": 163292
+      "texts": 3247,
+      "bytes": 163663
     },
     "it": {
-      "texts": 3245,
-      "bytes": 167875
+      "texts": 3247,
+      "bytes": 168280
     },
     "ja": {
-      "texts": 3245,
-      "bytes": 204344
+      "texts": 3247,
+      "bytes": 204847
     },
     "ko": {
-      "texts": 3245,
-      "bytes": 177871
+      "texts": 3247,
+      "bytes": 178270
     },
     "mr": {
-      "texts": 3245,
-      "bytes": 257497
+      "texts": 3247,
+      "bytes": 258129
     },
     "ms": {
-      "texts": 3245,
-      "bytes": 167935
+      "texts": 3247,
+      "bytes": 168345
     },
     "nl": {
-      "texts": 3245,
-      "bytes": 163864
+      "texts": 3247,
+      "bytes": 164278
     },
     "pa": {
-      "texts": 3245,
-      "bytes": 255663
+      "texts": 3247,
+      "bytes": 256302
     },
     "pl": {
-      "texts": 3245,
-      "bytes": 167192
+      "texts": 3247,
+      "bytes": 167587
     },
     "pt": {
-      "texts": 3245,
-      "bytes": 164227
+      "texts": 3247,
+      "bytes": 164649
     },
     "ro": {
-      "texts": 3245,
-      "bytes": 166843
+      "texts": 3247,
+      "bytes": 167256
     },
     "ru": {
-      "texts": 3245,
-      "bytes": 213267
+      "texts": 3247,
+      "bytes": 213794
     },
     "sv": {
-      "texts": 3245,
-      "bytes": 160063
+      "texts": 3247,
+      "bytes": 160460
     },
     "sw": {
-      "texts": 3245,
-      "bytes": 161249
+      "texts": 3247,
+      "bytes": 161651
     },
     "ta": {
-      "texts": 3245,
-      "bytes": 312012
+      "texts": 3247,
+      "bytes": 312738
     },
     "te": {
-      "texts": 3245,
-      "bytes": 288486
+      "texts": 3247,
+      "bytes": 289202
     },
     "th": {
-      "texts": 3245,
-      "bytes": 252374
+      "texts": 3247,
+      "bytes": 253029
     },
     "tr": {
-      "texts": 3245,
-      "bytes": 163032
+      "texts": 3247,
+      "bytes": 163410
     },
     "uk": {
-      "texts": 3245,
-      "bytes": 212271
+      "texts": 3247,
+      "bytes": 212811
     },
     "ur": {
-      "texts": 3245,
-      "bytes": 201119
+      "texts": 3247,
+      "bytes": 201627
     },
     "vi": {
-      "texts": 3245,
-      "bytes": 183309
+      "texts": 3247,
+      "bytes": 183730
     },
     "zh-Hant": {
-      "texts": 3245,
-      "bytes": 157140
+      "texts": 3247,
+      "bytes": 157504
     },
     "zh": {
-      "texts": 3245,
-      "bytes": 157143
+      "texts": 3247,
+      "bytes": 157501
     }
   }
 }
