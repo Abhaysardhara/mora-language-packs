@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-20",
+  "packs": {
+    "ar": {
+      "texts": 3245,
+      "bytes": 192586
+    },
+    "bn": {
+      "texts": 3245,
+      "bytes": 256574
+    },
+    "cs": {
+      "texts": 3245,
+      "bytes": 161424
+    },
+    "de": {
+      "texts": 3245,
+      "bytes": 169188
+    },
+    "el": {
+      "texts": 3245,
+      "bytes": 232803
+    },
+    "es": {
+      "texts": 3245,
+      "bytes": 169068
+    },
+    "fa": {
+      "texts": 3245,
+      "bytes": 201419
+    },
+    "fil": {
+      "texts": 3245,
+      "bytes": 172605
+    },
+    "fr": {
+      "texts": 3245,
+      "bytes": 174272
+    },
+    "gu": {
+      "texts": 3245,
+      "bytes": 251074
+    },
+    "he": {
+      "texts": 3245,
+      "bytes": 184612
+    },
+    "hi": {
+      "texts": 3245,
+      "bytes": 251941
+    },
+    "hu": {
+      "texts": 3245,
+      "bytes": 167429
+    },
+    "id": {
+      "texts": 3245,
+      "bytes": 163292
+    },
+    "it": {
+      "texts": 3245,
+      "bytes": 167875
+    },
+    "ja": {
+      "texts": 3245,
+      "bytes": 204344
+    },
+    "ko": {
+      "texts": 3245,
+      "bytes": 177871
+    },
+    "mr": {
+      "texts": 3245,
+      "bytes": 257497
+    },
+    "ms": {
+      "texts": 3245,
+      "bytes": 167935
+    },
+    "nl": {
+      "texts": 3245,
+      "bytes": 163864
+    },
+    "pa": {
+      "texts": 3245,
+      "bytes": 255663
+    },
+    "pl": {
+      "texts": 3245,
+      "bytes": 167192
+    },
+    "pt": {
+      "texts": 3245,
+      "bytes": 164227
+    },
+    "ro": {
+      "texts": 3245,
+      "bytes": 166843
+    },
+    "ru": {
+      "texts": 3245,
+      "bytes": 213267
+    },
+    "sv": {
+      "texts": 3245,
+      "bytes": 160063
+    },
+    "sw": {
+      "texts": 3245,
+      "bytes": 161249
+    },
+    "ta": {
+      "texts": 3245,
+      "bytes": 312012
+    },
+    "te": {
+      "texts": 3245,
+      "bytes": 288486
+    },
+    "th": {
+      "texts": 3245,
+      "bytes": 252374
+    },
+    "tr": {
+      "texts": 3245,
+      "bytes": 163032
+    },
+    "uk": {
+      "texts": 3245,
+      "bytes": 212271
+    },
+    "ur": {
+      "texts": 3245,
+      "bytes": 201119
+    },
+    "vi": {
+      "texts": 3245,
+      "bytes": 183309
+    },
+    "zh-Hant": {
+      "texts": 3245,
+      "bytes": 157140
+    },
+    "zh": {
+      "texts": 3245,
+      "bytes": 157143
+    }
+  }
+}
