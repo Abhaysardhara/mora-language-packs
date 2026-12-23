@@ -3,184 +3,184 @@
   "updated": "2026-12-23",
   "packs": {
     "ar": {
-      "rev": "f7609373",
-      "texts": 3280,
-      "bytes": 196406
+      "rev": "042c07c8",
+      "texts": 3284,
+      "bytes": 196806
     },
     "bn": {
-      "rev": "e5b5a92b",
-      "texts": 3280,
-      "bytes": 261699
+      "rev": "ab8ccee6",
+      "texts": 3284,
+      "bytes": 262234
     },
     "cs": {
-      "rev": "1c5d0b7a",
-      "texts": 3280,
-      "bytes": 164741
+      "rev": "8d728397",
+      "texts": 3284,
+      "bytes": 165060
     },
     "de": {
-      "rev": "08e7644f",
-      "texts": 3280,
-      "bytes": 172477
+      "rev": "f576f1d6",
+      "texts": 3284,
+      "bytes": 172816
     },
     "el": {
-      "rev": "90e2e0c6",
-      "texts": 3280,
-      "bytes": 237486
+      "rev": "583efb09",
+      "texts": 3284,
+      "bytes": 237995
     },
     "es": {
-      "rev": "68fa3369",
-      "texts": 3280,
-      "bytes": 172313
+      "rev": "687cc64c",
+      "texts": 3284,
+      "bytes": 172661
     },
     "fa": {
-      "rev": "5ebdb0a7",
-      "texts": 3280,
-      "bytes": 205605
+      "rev": "aab349b8",
+      "texts": 3284,
+      "bytes": 206085
     },
     "fil": {
-      "rev": "ef7f3f3d",
-      "texts": 3280,
-      "bytes": 176019
+      "rev": "17ab6faa",
+      "texts": 3284,
+      "bytes": 176402
     },
     "fr": {
-      "rev": "1dc2a69f",
-      "texts": 3280,
-      "bytes": 177676
+      "rev": "1cf885fe",
+      "texts": 3284,
+      "bytes": 178013
     },
     "gu": {
-      "rev": "b74751fa",
-      "texts": 3280,
-      "bytes": 256018
+      "rev": "1577e947",
+      "texts": 3284,
+      "bytes": 256541
     },
     "he": {
-      "rev": "694e19f4",
-      "texts": 3280,
-      "bytes": 188275
+      "rev": "1f689b99",
+      "texts": 3284,
+      "bytes": 188666
     },
     "hi": {
-      "rev": "4743db81",
-      "texts": 3280,
-      "bytes": 257057
+      "rev": "84fa214d",
+      "texts": 3284,
+      "bytes": 257654
     },
     "hu": {
-      "rev": "06caa363",
-      "texts": 3280,
-      "bytes": 170744
+      "rev": "7737b96f",
+      "texts": 3284,
+      "bytes": 171098
     },
     "id": {
-      "rev": "8edd6b41",
-      "texts": 3280,
-      "bytes": 166490
+      "rev": "ccdae993",
+      "texts": 3284,
+      "bytes": 166850
     },
     "it": {
-      "rev": "8535c249",
-      "texts": 3280,
-      "bytes": 171155
+      "rev": "558c5b33",
+      "texts": 3284,
+      "bytes": 171486
     },
     "ja": {
-      "rev": "10ef88e4",
-      "texts": 3280,
-      "bytes": 208123
+      "rev": "ae123dff",
+      "texts": 3284,
+      "bytes": 208539
     },
     "ko": {
-      "rev": "fb09b1f5",
-      "texts": 3280,
-      "bytes": 181290
+      "rev": "92c89063",
+      "texts": 3284,
+      "bytes": 181692
     },
     "mr": {
-      "rev": "454d36be",
-      "texts": 3280,
-      "bytes": 262603
+      "rev": "6aa6f9ce",
+      "texts": 3284,
+      "bytes": 263191
     },
     "ms": {
-      "rev": "28a34639",
-      "texts": 3280,
-      "bytes": 171209
+      "rev": "3aef1c58",
+      "texts": 3284,
+      "bytes": 171544
     },
     "nl": {
-      "rev": "04aa461e",
-      "texts": 3280,
-      "bytes": 167131
+      "rev": "7149c84c",
+      "texts": 3284,
+      "bytes": 167456
     },
     "pa": {
-      "rev": "a4abf9ad",
-      "texts": 3280,
-      "bytes": 260618
+      "rev": "12ccd20a",
+      "texts": 3284,
+      "bytes": 261204
     },
     "pl": {
-      "rev": "80f104c1",
-      "texts": 3280,
-      "bytes": 170440
+      "rev": "2ea14195",
+      "texts": 3284,
+      "bytes": 170781
     },
     "pt": {
-      "rev": "1e8b5455",
-      "texts": 3280,
-      "bytes": 167489
+      "rev": "32d1032d",
+      "texts": 3284,
+      "bytes": 167833
     },
     "ro": {
-      "rev": "b1775e6a",
-      "texts": 3280,
-      "bytes": 170186
+      "rev": "9ced123b",
+      "texts": 3284,
+      "bytes": 170534
     },
     "ru": {
-      "rev": "7cf3f046",
-      "texts": 3280,
-      "bytes": 217544
+      "rev": "395d1827",
+      "texts": 3284,
+      "bytes": 217978
     },
     "sv": {
-      "rev": "ac39ef3b",
-      "texts": 3280,
-      "bytes": 163272
+      "rev": "1f2d7129",
+      "texts": 3284,
+      "bytes": 163594
     },
     "sw": {
-      "rev": "8fdb3d2b",
-      "texts": 3280,
-      "bytes": 164474
+      "rev": "377c3c1e",
+      "texts": 3284,
+      "bytes": 164831
     },
     "ta": {
-      "rev": "40341786",
-      "texts": 3280,
-      "bytes": 318095
+      "rev": "d2d938da",
+      "texts": 3284,
+      "bytes": 318837
     },
     "te": {
-      "rev": "9bc8f55b",
-      "texts": 3280,
-      "bytes": 294019
+      "rev": "927727f6",
+      "texts": 3284,
+      "bytes": 294623
     },
     "th": {
-      "rev": "8a979766",
-      "texts": 3280,
-      "bytes": 257481
+      "rev": "209d9584",
+      "texts": 3284,
+      "bytes": 257982
     },
     "tr": {
-      "rev": "dc66841c",
-      "texts": 3280,
-      "bytes": 166337
+      "rev": "2e18ab30",
+      "texts": 3284,
+      "bytes": 166712
     },
     "uk": {
-      "rev": "4b733111",
-      "texts": 3280,
-      "bytes": 216452
+      "rev": "2de6ce56",
+      "texts": 3284,
+      "bytes": 216866
     },
     "ur": {
-      "rev": "e630b7f5",
-      "texts": 3280,
-      "bytes": 205195
+      "rev": "aad119b3",
+      "texts": 3284,
+      "bytes": 205675
     },
     "vi": {
-      "rev": "1d166bf1",
-      "texts": 3280,
-      "bytes": 186767
+      "rev": "ce0f2462",
+      "texts": 3284,
+      "bytes": 187137
     },
     "zh-Hant": {
-      "rev": "8c0cda4a",
-      "texts": 3280,
-      "bytes": 160230
+      "rev": "071eecc1",
+      "texts": 3284,
+      "bytes": 160559
     },
     "zh": {
-      "rev": "b62f849d",
-      "texts": 3280,
-      "bytes": 160209
+      "rev": "d36ae66c",
+      "texts": 3284,
+      "bytes": 160538
     }
   }
 }
