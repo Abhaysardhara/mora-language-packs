@@ -1,7 +1,7 @@
 # Mora language packs
 
 Translation data for the **Mora: English for Kids** app: one JSON file per home language, in a folder per set
-(`v1/`), each with a `manifest.json` listing its packs and their revisions.
+(`v1/`, `v2/`), each with a `manifest.json` listing its packs and their revisions.
 
 An app version reads the set it was built for (`v<PACKS_VERSION>/<code>.json`), so a newer release never changes what an
 older one sees. The app downloads a pack once, when a grown-up chooses that language in Parents → Settings, keeps it on the
